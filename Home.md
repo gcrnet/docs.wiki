@@ -1,4 +1,4 @@
-(hold logo)
+![gcrNet Logo](https://raw.githubusercontent.com/gcrnet/docs/master/images/gcrNetSmWeb.jpg)
 
 Welcome to the Gate City Research Network (gcrNet) home. The gcrNet is a multi-institutional Science-DMZ created by UNC Greensboro and North Carolina A&T University for the purpose of supporting data intensive research, and is available to faculty at both institutions and their research collaborators.
 
