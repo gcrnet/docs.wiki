@@ -6,11 +6,11 @@ Welcome to the Gate City Research Network (gcrNet) home. The gcrNet is a multi-i
 
 An overview of what the gcrNet is, including more information about Science DMZs.
 
-### [Project Information]
+### [Project Information](https://github.com/gcrnet/docs/wiki/Project-Information)
 
 Links to the project plan.
 
-### [Network Information]
+### [Network Information](https://github.com/gcrnet/docs/wiki/Network-Information)
 
 Technical information about the gcrNet network.
 
