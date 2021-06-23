@@ -4,3 +4,4 @@ The gcrNet provides a dedicated internet link for research as well as the infras
 
 The gcrNet is available to research faculty at both UNC Greensboro and NC A&T, as well as their collaborators. More information can be found in the [Getting Started] section.
 
+Information about the structure and management of the gcrNet can be found in the [gcrNet Governance](https://github.com/gcrnet/docs/blob/master/gcrNet_governance.md)
